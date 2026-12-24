@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Harsh Raj Gupta</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header with navigation (same on every page) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="index.html">Harsh Raj Gupta</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Contact</h1>
+
+    <div class="card-grid">
+      <section class="card">
+        <h2>Contact Details</h2>
+        <ul>
+          <li>Email: <a href="mailto:rajharsh7070@gmail.com">rajharsh7070@gmail.com</a></li>
+          <li>Phone: +91-9835251540</li>
+          <li>LinkedIn: <a href="https://linkedin.com/in/harshraj677" target="_blank" rel="noopener">linkedin.com/in/harshraj677</a></li>
+          <li>GitHub: <a href="https://github.com/harshraj677" target="_blank" rel="noopener">github.com/harshraj677</a></li>
+          <li>Portfolio: <a href="https://harx.netlify.app/" target="_blank" rel="noopener">harx.netlify.app</a></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Contact Form</h2>
+        <p class="meta">Demo form only. It does not send messages to a server.</p>
+        <form id="contact-form" class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required minlength="3">
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9+\- ]{10,15}" title="Enter 10 to 15 digits">
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required>
+
+          <label for="reason">Reason for contact</label>
+          <select id="reason" name="reason" required>
+            <option value="">-- Select --</option>
+            <option>Internship</option>
+            <option>Project collaboration</option>
+            <option>Other</option>
+          </select>
+
+          <p><strong>Preferred reply:</strong></p>
+          <input type="radio" id="reply-email" name="reply" value="email" checked>
+          <label class="inline-label" for="reply-email">Email</label>
+          <input type="radio" id="reply-phone" name="reply" value="phone">
+          <label class="inline-label" for="reply-phone">Phone</label>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+
+          <p>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label class="inline-label" for="agree">I confirm the details above are correct</label>
+          </p>
+
+          <button type="submit" class="button">Submit</button>
+        </form>
+        <p id="form-message"></p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <p>Email: <a href="mailto:rajharsh7070@gmail.com">rajharsh7070@gmail.com</a></p>
+    <p>
+      <a href="https://linkedin.com/in/harshraj677" target="_blank" rel="noopener">LinkedIn</a> |
+      <a href="https://github.com/harshraj677" target="_blank" rel="noopener">GitHub</a> |
+      <a href="https://harx.netlify.app/" target="_blank" rel="noopener">Portfolio</a>
+    </p>
+    <p>&copy; <span id="year">2026</span> Harsh Raj Gupta. BCS504L Web Technology Lab - Assignment 1.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
